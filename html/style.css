@@ -1,0 +1,75 @@
+* {
+  margin: 0%;
+  padding: 0%;
+}
+
+h1 {
+  color: beige;
+}
+#h2 {
+  color: rgb(245, 142, 17);
+}
+.h3 {
+  color: khaki;
+}
+body {
+  background-image: url("image.jpg");
+}
+.px {
+  width: 200px;
+  background-color: azure;
+}
+
+.percent {
+  width: 50%;
+  background-color: azure;
+}
+
+.em {
+  font-size: 2em;
+  background-color: azure;
+}
+
+.rem {
+  font-size: 2rem;
+  background-color: azure;
+}
+
+.vh {
+  height: 20vh;
+  background-color: azure;
+}
+
+.vw {
+  width: 50vw;
+  background-color: azure;
+}
+.grid-container {
+  display: grid;
+  grid-template-columns: 100px 100px 100px;
+  gap: 15px;
+}
+
+.box {
+  background-color: tomato;
+  color: white;
+  padding: 30px;
+  text-align: center;
+  font-size: 24px;
+  border-radius: 10px;
+}
+.flex-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+  gap: 20px;
+}
+
+.item {
+  background-color: dodgerblue;
+  color: white;
+  padding: 40px;
+  font-size: 24px;
+  border-radius: 50%;
+  text-align: center;
+}
